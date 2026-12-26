@@ -1,0 +1,8 @@
+date,asset,rounds,settled_rounds,flat_rounds,unknown_outcome_rounds,rounds_without_mid_quotes,mid_quotes_in_window
+2026-12-10,BTC,88,88,0,0,0,1387296
+2026-12-10,BNB,88,88,0,0,0,853502
+2026-12-10,DOGE,88,88,0,0,0,934060
+2026-12-10,ETH,88,88,0,0,0,1367892
+2026-12-10,HYPE,88,88,0,0,0,1354672
+2026-12-10,SOL,88,88,0,0,0,1397446
+2026-12-10,XRP,88,88,0,0,0,1611986

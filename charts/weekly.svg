@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="Kalshi 15m: weekly reversal rate by threshold">
+
+<style>
+  .bg{fill:#fcfcfb} .t1{fill:#0b0b0b} .t2{fill:#52514e} .grid{stroke:#e4e3df}
+  .s1{stroke:#2a78d6;fill:#2a78d6} .s2{stroke:#eb6834;fill:#eb6834} .s3{stroke:#1baf7a;fill:#1baf7a}
+  .ref{stroke:#8a8984;fill:#8a8984} .ring{stroke:#fcfcfb}
+  text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px}
+  .title{font-size:14px;font-weight:600}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#1a1a19} .t1{fill:#f0efec} .t2{fill:#c3c2b7} .grid{stroke:#34332f}
+    .s1{stroke:#3987e5;fill:#3987e5} .s2{stroke:#d95926;fill:#d95926} .s3{stroke:#199e70;fill:#199e70}
+    .ref{stroke:#9d9c96;fill:#9d9c96} .ring{stroke:#1a1a19}
+  }
+</style>
+
+<rect class="bg" width="720" height="360" rx="8"/>
+<text class="t1 title" x="56" y="24">Kalshi 15m: weekly reversal rate by threshold</text>
+<line class="grid" x1="56" x2="600" y1="316.0" y2="316.0" stroke-width="1"/>
+<text class="t2" x="48" y="320.0" text-anchor="end">0%</text>
+<line class="grid" x1="56" x2="600" y1="261.6" y2="261.6" stroke-width="1"/>
+<text class="t2" x="48" y="265.6" text-anchor="end">5%</text>
+<line class="grid" x1="56" x2="600" y1="207.2" y2="207.2" stroke-width="1"/>
+<text class="t2" x="48" y="211.2" text-anchor="end">10%</text>
+<line class="grid" x1="56" x2="600" y1="152.8" y2="152.8" stroke-width="1"/>
+<text class="t2" x="48" y="156.8" text-anchor="end">15%</text>
+<line class="grid" x1="56" x2="600" y1="98.4" y2="98.4" stroke-width="1"/>
+<text class="t2" x="48" y="102.4" text-anchor="end">20%</text>
+<line class="grid" x1="56" x2="600" y1="44.0" y2="44.0" stroke-width="1"/>
+<text class="t2" x="48" y="48.0" text-anchor="end">25%</text>
+<text class="t2" x="328.0" y="334" text-anchor="middle">2026-12-07</text>
+<path class="s1" d="M328.0,176.5" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s1" cx="328.0" cy="176.5" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="180.5">90%</text>
+<path class="s2" d="M328.0,243.6" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s2" cx="328.0" cy="243.6" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="247.6">95%</text>
+<path class="s3" d="M328.0,300.1" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s3" cx="328.0" cy="300.1" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="304.1">99%</text>
+<text class="t2" x="56" y="352">week starting (Monday, UTC) · all assets · mid price</text>
+</svg>
