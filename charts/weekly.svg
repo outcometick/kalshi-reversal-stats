@@ -28,14 +28,14 @@
 <line class="grid" x1="56" x2="600" y1="44.0" y2="44.0" stroke-width="1"/>
 <text class="t2" x="48" y="48.0" text-anchor="end">25%</text>
 <text class="t2" x="328.0" y="334" text-anchor="middle">2026-12-07</text>
-<path class="s1" d="M328.0,176.5" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s1" cx="328.0" cy="176.5" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="180.5">90%</text>
-<path class="s2" d="M328.0,243.6" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s2" cx="328.0" cy="243.6" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="247.6">95%</text>
-<path class="s3" d="M328.0,300.1" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s3" cx="328.0" cy="300.1" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="304.1">99%</text>
+<path class="s1" d="M328.0,195.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s1" cx="328.0" cy="195.2" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="199.2">90%</text>
+<path class="s2" d="M328.0,256.0" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s2" cx="328.0" cy="256.0" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="260.0">95%</text>
+<path class="s3" d="M328.0,304.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s3" cx="328.0" cy="304.2" r="4" stroke="none"/>
+<text class="t1" x="338.0" y="308.2">99%</text>
 <text class="t2" x="56" y="352">week starting (Monday, UTC) · all assets · mid price</text>
 </svg>
