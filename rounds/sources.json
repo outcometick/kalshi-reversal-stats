@@ -223,5 +223,30 @@
   "data/kalshi/trades/KXHYPE15M/KXHYPE15M-kalshi-trades-2026-12-18.jsonl.gz": "655ddb44ac0a3664ceaf67b6dd8198a4413dea3d9fc56cb89819372e3a963945",
   "data/kalshi/markets/kalshi-markets-2026-12-18.jsonl.gz": "104216d8b477fa314dbadb7abbab0e7ae59a2fc31ad3fbed87dc8d1923b59887",
   "data/kalshi/markets/kalshi-markets-2026-12-19.jsonl.gz": "7c6b3019a6516a5d0ce50d0cb215b9e9525c3fefc7bb6ff912fee66abb6e0ce2"
+ },
+ "2026-12-19": {
+  "data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-18.jsonl.gz": "b792bcc8eb1fa12f7ef04da371a82fb5bd56e7aa73e562f58d0eee34d7e76129",
+  "data/kalshi/orderbook/KXBTC15M/KXBTC15M-kalshi-orderbook-2026-12-19.jsonl.gz": "22f7a06c1975b75e0facf7a32ab8363d5b67ce410190a992ef93034720462915",
+  "data/kalshi/trades/KXBTC15M/KXBTC15M-kalshi-trades-2026-12-19.jsonl.gz": "d397b6d8eec951ac0ff69088ee6ee9782dfb6c6ba3f405181155e94edfe236cc",
+  "data/kalshi/orderbook/KXETH15M/KXETH15M-kalshi-orderbook-2026-12-18.jsonl.gz": "085c454f6bf1b9b022948e26a24b954a6329ac854a687f82a68311217dad7ddd",
+  "data/kalshi/orderbook/KXETH15M/KXETH15M-kalshi-orderbook-2026-12-19.jsonl.gz": "089403f7f0eed134d41b125a75518c267590c6a2c47ea66aee46a05512694268",
+  "data/kalshi/trades/KXETH15M/KXETH15M-kalshi-trades-2026-12-19.jsonl.gz": "4667ac8ab4aa210d2d12a2158e097ffde6307db7014afcf7cd2ccb1f487dba77",
+  "data/kalshi/orderbook/KXSOL15M/KXSOL15M-kalshi-orderbook-2026-12-18.jsonl.gz": "988754ec115ce1bc0799d6de4efb49da5be52146a0c1aecccd86216b6872f166",
+  "data/kalshi/orderbook/KXSOL15M/KXSOL15M-kalshi-orderbook-2026-12-19.jsonl.gz": "b3c5cc501b5ce854ae1b8b797353aff2cd660e4d12ce1bed0349b43495129107",
+  "data/kalshi/trades/KXSOL15M/KXSOL15M-kalshi-trades-2026-12-19.jsonl.gz": "005dd5371662bae153f45557fcd286cf6c785397d271b69796672067ff4a63e5",
+  "data/kalshi/orderbook/KXXRP15M/KXXRP15M-kalshi-orderbook-2026-12-18.jsonl.gz": "50a0fe9250c6220888fa701311cc3c80842367d7c69b7f4cb50ba07bdb258ef6",
+  "data/kalshi/orderbook/KXXRP15M/KXXRP15M-kalshi-orderbook-2026-12-19.jsonl.gz": "33f15fcad41f578631b2a4e60ea20c3ac85bffe4d45630cc3cc26c3fba691237",
+  "data/kalshi/trades/KXXRP15M/KXXRP15M-kalshi-trades-2026-12-19.jsonl.gz": "0828f812bd0314fcbc741a34fb6e7e0239dc2a365faac3b3bf40d868e86dc9fa",
+  "data/kalshi/orderbook/KXDOGE15M/KXDOGE15M-kalshi-orderbook-2026-12-18.jsonl.gz": "48ebd4f9b6b4acd9593870392c31fd4e801104bce5eae00664d0eb22b276bf7d",
+  "data/kalshi/orderbook/KXDOGE15M/KXDOGE15M-kalshi-orderbook-2026-12-19.jsonl.gz": "07d353e64c613f9c6d66860557032f9db28d1c677ea6280804e8f5267cdf4a2c",
+  "data/kalshi/trades/KXDOGE15M/KXDOGE15M-kalshi-trades-2026-12-19.jsonl.gz": "1d90ee0fc8008c33a7d13ab1b3fdf90352249dd4c25e225d329ab8e5ec95a90f",
+  "data/kalshi/orderbook/KXBNB15M/KXBNB15M-kalshi-orderbook-2026-12-18.jsonl.gz": "3555e5debf11b2b753fb4a7d10974cc70bbdccb30129371848b49626c65b412d",
+  "data/kalshi/orderbook/KXBNB15M/KXBNB15M-kalshi-orderbook-2026-12-19.jsonl.gz": "b5d7049089a10ed7e372c799e69c06c4ce78b54196fda87a7ee0ab274e0d3738",
+  "data/kalshi/trades/KXBNB15M/KXBNB15M-kalshi-trades-2026-12-19.jsonl.gz": "e0076e25e05ccc7714a96ea5f2e8c213ef7a6676e509e6bdcab208f3051bd32a",
+  "data/kalshi/orderbook/KXHYPE15M/KXHYPE15M-kalshi-orderbook-2026-12-18.jsonl.gz": "a13091b0758d7422f6e06e6e3b26a7047f9b4245c7f2666d3bb675566ad02b24",
+  "data/kalshi/orderbook/KXHYPE15M/KXHYPE15M-kalshi-orderbook-2026-12-19.jsonl.gz": "130ed715e26af46ce75b52689a071f2d0790dd9f63af897ef1182c3078bc5b46",
+  "data/kalshi/trades/KXHYPE15M/KXHYPE15M-kalshi-trades-2026-12-19.jsonl.gz": "cc4e2ff1350eca61b614c8289b8675d746240e7326971f079af7a8fb32999a43",
+  "data/kalshi/markets/kalshi-markets-2026-12-19.jsonl.gz": "7c6b3019a6516a5d0ce50d0cb215b9e9525c3fefc7bb6ff912fee66abb6e0ce2",
+  "data/kalshi/markets/kalshi-markets-2026-12-20.jsonl.gz": "cec5bd132059dfcec357ed4c48b8b3944e8fbfb36082d0442aaa0edd395ed09b"
  }
 }
