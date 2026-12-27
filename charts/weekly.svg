@@ -18,24 +18,25 @@
 <line class="grid" x1="56" x2="600" y1="316.0" y2="316.0" stroke-width="1"/>
 <text class="t2" x="48" y="320.0" text-anchor="end">0%</text>
 <line class="grid" x1="56" x2="600" y1="261.6" y2="261.6" stroke-width="1"/>
-<text class="t2" x="48" y="265.6" text-anchor="end">2.5%</text>
+<text class="t2" x="48" y="265.6" text-anchor="end">5%</text>
 <line class="grid" x1="56" x2="600" y1="207.2" y2="207.2" stroke-width="1"/>
-<text class="t2" x="48" y="211.2" text-anchor="end">5%</text>
+<text class="t2" x="48" y="211.2" text-anchor="end">10%</text>
 <line class="grid" x1="56" x2="600" y1="152.8" y2="152.8" stroke-width="1"/>
-<text class="t2" x="48" y="156.8" text-anchor="end">7.5%</text>
+<text class="t2" x="48" y="156.8" text-anchor="end">15%</text>
 <line class="grid" x1="56" x2="600" y1="98.4" y2="98.4" stroke-width="1"/>
-<text class="t2" x="48" y="102.4" text-anchor="end">10%</text>
+<text class="t2" x="48" y="102.4" text-anchor="end">20%</text>
 <line class="grid" x1="56" x2="600" y1="44.0" y2="44.0" stroke-width="1"/>
-<text class="t2" x="48" y="48.0" text-anchor="end">12.5%</text>
-<text class="t2" x="328.0" y="334" text-anchor="middle">2026-12-07</text>
-<path class="s1" d="M328.0,111.8" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s1" cx="328.0" cy="111.8" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="115.8">90%</text>
-<path class="s2" d="M328.0,211.8" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s2" cx="328.0" cy="211.8" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="215.8">95%</text>
-<path class="s3" d="M328.0,294.5" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s3" cx="328.0" cy="294.5" r="4" stroke="none"/>
-<text class="t1" x="338.0" y="298.5">99%</text>
+<text class="t2" x="48" y="48.0" text-anchor="end">25%</text>
+<text class="t2" x="192.0" y="334" text-anchor="middle">2026-12-07</text>
+<text class="t2" x="464.0" y="334" text-anchor="middle">2026-12-14</text>
+<path class="s1" d="M192.0,213.9 L464.0,192.9" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s1" cx="464.0" cy="192.9" r="4" stroke="none"/>
+<text class="t1" x="474.0" y="196.9">90%</text>
+<path class="s2" d="M192.0,263.9 L464.0,248.0" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s2" cx="464.0" cy="248.0" r="4" stroke="none"/>
+<text class="t1" x="474.0" y="252.0">95%</text>
+<path class="s3" d="M192.0,305.3 L464.0,304.7" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s3" cx="464.0" cy="304.7" r="4" stroke="none"/>
+<text class="t1" x="474.0" y="308.7">99%</text>
 <text class="t2" x="56" y="352">week starting (Monday, UTC) · all assets · mid price</text>
 </svg>
