@@ -31,14 +31,14 @@
 <text class="t2" x="260.0" y="334" text-anchor="middle">2026-12-14</text>
 <text class="t2" x="396.0" y="334" text-anchor="middle">2026-12-21</text>
 <text class="t2" x="532.0" y="334" text-anchor="middle">2026-12-28</text>
-<path class="s1" d="M124.0,111.8 L260.0,121.7 L396.0,133.0 L532.0,112.0" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s1" cx="532.0" cy="112.0" r="4" stroke="none"/>
-<text class="t1" x="542.0" y="116.0">90%</text>
-<path class="s2" d="M124.0,211.8 L260.0,212.5 L396.0,228.0 L532.0,201.0" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s2" cx="532.0" cy="201.0" r="4" stroke="none"/>
-<text class="t1" x="542.0" y="205.0">95%</text>
-<path class="s3" d="M124.0,294.5 L260.0,296.3 L396.0,302.9 L532.0,298.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s3" cx="532.0" cy="298.2" r="4" stroke="none"/>
-<text class="t1" x="542.0" y="302.2">99%</text>
+<path class="s1" d="M124.0,111.8 L260.0,121.7 L396.0,133.0 L532.0,128.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s1" cx="532.0" cy="128.2" r="4" stroke="none"/>
+<text class="t1" x="542.0" y="132.2">90%</text>
+<path class="s2" d="M124.0,211.8 L260.0,212.5 L396.0,228.0 L532.0,211.3" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s2" cx="532.0" cy="211.3" r="4" stroke="none"/>
+<text class="t1" x="542.0" y="215.3">95%</text>
+<path class="s3" d="M124.0,294.5 L260.0,296.3 L396.0,302.9 L532.0,296.5" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s3" cx="532.0" cy="296.5" r="4" stroke="none"/>
+<text class="t1" x="542.0" y="300.5">99%</text>
 <text class="t2" x="56" y="352">week starting (Monday, UTC) · all assets · mid price</text>
 </svg>
